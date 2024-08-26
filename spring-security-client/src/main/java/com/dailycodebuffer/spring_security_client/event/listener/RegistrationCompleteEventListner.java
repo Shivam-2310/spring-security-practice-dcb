@@ -24,6 +24,6 @@ public class RegistrationCompleteEventListner implements ApplicationListener <Re
         userService.saveVerificationTokenForUser(token,user);
         String url = event.getApplicationUrl()+"verifyRegistration?token="+token;
 
-        log.info("click the link to verify ur account"+url);
+        log.info("click the link to verify ur account "+url);
     }
 }
