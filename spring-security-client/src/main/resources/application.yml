@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+spring:
+    datasource:
+      username: postgres
+      url: jdbc:postgresql://localhost:5432/user-registration
+      password: root
+    jpa:
+      show-sql: true
+      hibernate:
+        ddl-auto: update
