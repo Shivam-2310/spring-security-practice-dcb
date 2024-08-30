@@ -14,7 +14,9 @@ public class WebSecurityConfig {
 
     private static final String[] WHITE_LIST_URLS={
             "/hello",
-            "/register"
+            "/register",
+            "/resendVerifyToken",
+            "/verifyRegistration"
     };
 
     @Bean

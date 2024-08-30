@@ -22,7 +22,7 @@ public class RegistrationCompleteEventListner implements ApplicationListener <Re
         User user = event.getUser();
         String token = UUID.randomUUID().toString();
         userService.saveVerificationTokenForUser(token,user);
-        String url = event.getApplicationUrl()+"verifyRegistration?token="+token;
+        String url = event.getApplicationUrl()+"/verifyRegistration?token="+token;
 
         log.info("click the link to verify ur account "+url);
     }
